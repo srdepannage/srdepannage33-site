@@ -21,6 +21,11 @@
 <script>
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('js',new Date());gtag('config','AW-18604403190');
+gtag('config','AW-18604403190/ZAJgCPO2-c0dEPbToqdF',{'phone_conversion_number':'06 09 75 74 76','phone_conversion_callback':function(f,m){
+var run=function(){var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,null),n,l=[];while(n=w.nextNode()){if(n.nodeValue.indexOf('06 09 75 74 76')>-1&&!/^(SCRIPT|STYLE)$/.test(n.parentNode.nodeName))l.push(n);}
+l.forEach(function(t){t.nodeValue=t.nodeValue.split('06 09 75 74 76').join(f);});
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){a.setAttribute('href','tel:'+m);});};
+if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}else{run();}}});
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a');if(!a)return;var h=a.getAttribute('href')||'';
 if(h.indexOf('tel:')===0){gtag('event','conversion',{'send_to':'AW-18604403190/jNzCCP_a9MUdEPbToqdF'});}
 else if(h.indexOf('wa.me')>-1){gtag('event','conversion',{'send_to':'AW-18604403190/eOe-CILb9MUdEPbToqdF'});}
