@@ -69,9 +69,12 @@ if(location.pathname.indexOf('/merci')===0){gtag('event','conversion',{'send_to'
 <section id="demande" class="band"><div class="wrap">
 <div class="kicker">Formulaire</div><h2>Demande d'intervention</h2>
 <p class="lead" style="margin:0">Pour une épave ou un remorquage à prévoir. En urgence, appelez directement le <a href="tel:+33609757476">06 09 75 74 76</a>.</p>
-<form class="devis" name="intervention" method="POST" action="/merci/" data-netlify="true" netlify-honeypot="bot-field">
-<input type="hidden" name="form-name" value="intervention">
-<p class="hidden"><label>Ne pas remplir <input name="bot-field"></label></p>
+<form class="devis" name="intervention" method="POST" action="https://formsubmit.co/srdepannage33@gmail.com">
+<input type="hidden" name="_subject" value="Nouvelle demande d'intervention - srdepannage33.fr">
+<input type="hidden" name="_next" value="https://srdepannage33.fr/merci/">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<p class="hidden"><label>Ne pas remplir <input name="_honey" tabindex="-1" autocomplete="off"></label></p>
 <label>Votre besoin<select name="besoin"><option>Enlèvement d'épave gratuit</option><option>Dépannage sur place</option><option>Remorquage vers un garage</option><option>Véhicule accidenté</option><option>Transport de véhicule / moto</option><option>Batterie</option><option>Autre</option></select></label>
 <label>Véhicule<input name="vehicule" placeholder="Marque, modèle"></label>
 <label>Ville ou adresse<input name="ville" placeholder="Où se trouve le véhicule ?"></label>
